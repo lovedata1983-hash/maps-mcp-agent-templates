@@ -1,0 +1,7 @@
+# Tested on 2026-12-12 with Python 3.12.
+smolagents[mcp,openai]==1.26.0
+# mcpadapt 0.1.20 (used by smolagents for MCP) imports names that mcp 2.x removed.
+mcp>=1.26,<2
+# mcp 1.x imports its websocket client at load time through mcpadapt.
+websockets>=15
+python-dotenv>=1.0
