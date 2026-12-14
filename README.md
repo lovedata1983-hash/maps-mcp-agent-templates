@@ -186,7 +186,7 @@ The hosted server and the npm package may not offer the same tools at the same t
 
 ## Is there a free tier? Get a free TomTom API key
 
-1. Create a developer account at the [TomTom Developer Portal](https://developer.tomtom.com/) and sign in.
+1. Create a free TomTom developer account and sign in. The [TomTom MCP Server docs](https://docs.tomtom.com/tomtom-maps-mcp/documentation/overview) explain the setup.
 2. Open **API & SDK Keys** and create a key.
 3. Select the APIs for the key. [TomTom's README](https://github.com/tomtom-international/tomtom-maps-mcp#quick-start) says to select all available APIs. Its troubleshooting section names the products the server uses: Search, Geocoding, Reverse Geocoding, Routing, Traffic and Map Display. For the hosted server the key also needs MCP Server access enabled.
 
@@ -238,7 +238,7 @@ Output from a run on Friday, December 12, 2026 with `Qwen/Qwen3.8-27B`:
 
 **401 "TomTom rejected the API key as missing or invalid".** TomTom does not know the key. Check for typos and stray spaces in `.env`.
 
-**403 "TomTom refused this request for the API key".** The key is valid but may not make that request. The account may have used its free requests. Its plan may not include that API. Or the key may lack a product. Check the key's products in the [Developer Portal](https://developer.tomtom.com/).
+**403 "TomTom refused this request for the API key".** The key is valid but may not make that request. The account may have used its free requests. Its plan may not include that API. Or the key may lack a product. Check the key's products in your TomTom developer account.
 
 **The model answers without calling a tool or calls tools with wrong arguments.** Use a model that supports tool calling. Smaller models are less reliable with tools that take many arguments.
 
