@@ -186,11 +186,11 @@ The hosted server and the npm package may not offer the same tools at the same t
 
 ## Is there a free tier? Get a free TomTom API key
 
-1. Create a free TomTom developer account and sign in. The [TomTom MCP Server docs](https://docs.tomtom.com/tomtom-maps-mcp/documentation/overview) explain the setup.
+1. Create a free TomTom developer account and sign in. The [TomTom MCP Server docs](https://docs.tomtom.com/tomtom-maps-mcp/documentation/overview?utm_source=github&utm_medium=referral&utm_content=maps-mcp-agent-templates) explain the setup.
 2. Open **API & SDK Keys** and create a key.
 3. Select the APIs for the key. [TomTom's README](https://github.com/tomtom-international/tomtom-maps-mcp#quick-start) says to select all available APIs. Its troubleshooting section names the products the server uses: Search, Geocoding, Reverse Geocoding, Routing, Traffic and Map Display. For the hosted server the key also needs MCP Server access enabled.
 
-The calls the MCP server makes count against the key's API usage, in hosted and in local mode. New accounts get free requests every month. See [TomTom's pricing page](https://docs.tomtom.com/pricing) for the current allowances.
+The calls the MCP server makes count against the key's API usage, in hosted and in local mode. New accounts get free requests every month. See [TomTom's pricing page](https://docs.tomtom.com/pricing?utm_source=github&utm_medium=referral&utm_content=maps-mcp-agent-templates) for the current allowances.
 
 ## Use another model or provider
 
