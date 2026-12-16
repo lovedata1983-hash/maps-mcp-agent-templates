@@ -4,6 +4,14 @@
 
 Every template was run for real against TomTom's hosted server and a local copy of the server. The excerpts below come from those runs. They keep the tool calls and the model's own words but leave out the values TomTom's APIs returned: each returned value is replaced by a short description in angle brackets, such as `<miles>`.
 
+## Who is this for?
+
+Developers who want to give an AI agent maps tools and start from working code. Use it to:
+
+- Let an agent find addresses, places and drive times
+- Compare four ways to connect an agent to an MCP server
+- Change the model or the provider and keep the rest
+
 ## Quick start
 
 You need Python 3.10 or later, a [TomTom API key](#is-there-a-free-tier-get-a-free-tomtom-api-key) and a [Hugging Face access token](https://huggingface.co/settings/tokens) (or a key for any other OpenAI-compatible provider).
@@ -249,6 +257,12 @@ Output from a run on Friday, December 12, 2026 with `Qwen/Qwen3.8-27B`:
 **The local server is slow to start the first time.** `npx` downloads the package on first use. Later runs start faster.
 
 **A run hangs.** Model providers sometimes stall. Stop the run and start it again or try another model.
+
+## Documentation and related resources
+
+- [TomTom Maps MCP server documentation](https://docs.tomtom.com/tomtom-maps-mcp/documentation/overview?utm_source=github&utm_medium=referral&utm_content=maps-mcp-agent-templates)
+- [Model Context Protocol documentation](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [maps-mcp-agent-eval: test how well your agent uses the tools](https://github.com/lovedata1983-hash/maps-mcp-agent-eval)
 
 ## License
 
